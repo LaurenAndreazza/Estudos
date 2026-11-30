@@ -1,0 +1,19 @@
+# Arquivos temporários do sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Arquivos temporários do Excel / planilhas abertas
+~$*.xlsx
+~$*.xls
+
+# Configurações locais de janela do Obsidian (mantém suas notas limpas)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+
+# Ambiente Python / caches (caso volte a rodar scripts em Arquivo-Python)
+__pycache__/
+*.pyc
+.venv/
+venv/
