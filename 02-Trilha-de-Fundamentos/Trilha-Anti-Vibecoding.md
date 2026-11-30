@@ -5,11 +5,12 @@ Marque `[x]` somente quando você conseguir **explicar com suas palavras** ou **
 ---
 
 ## Fase 0 — Perder o medo do Terminal e do Git
-- [ ] Entender a diferença entre Git e GitHub
-- [ ] Clonar um repositório no computador (`git clone`)
-- [ ] Subir meu primeiro arquivo/planilha usando `git status`, `git add`, `git commit`, `git push`
-- [ ] Puxar atualizações da nuvem com `git pull`
-- [ ] Entender o que é uma branch e um Pull Request
+- [x] Entender a diferença entre Git e GitHub
+- [x] Clonar um repositório no computador (`git clone`)
+- [x] Subir arquivos usando `git status`, `git add`, `git commit`, `git push`
+- [x] Puxar atualizações da nuvem com `git pull`
+- [x] Fazer merge de um Pull Request no GitHub
+- [ ] Subir uma planilha em `05-Planilhas-e-Arquivos/` pelo Git
 
 ## Fase 1 — Raio-X do Navegador (DevTools)
 - [ ] Abrir o DevTools (F12) no site rodando
