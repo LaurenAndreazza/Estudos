@@ -31,11 +31,18 @@ Se aparecer semana de provas ou alguma recuperação (como a nota de **Sistemas 
 
 ---
 
-## 2. Radar & Curadoria Oficial dos Cursos Harvard CS50 (2026)
+## 2. Radar & Curadoria Oficial: Combo Harvard CS50 + Alura
 
-Você pediu para olhar os cursos do **CS50 de Harvard** e modular tudo para o seu objetivo real. A excelente notícia verificada diretamente no portal oficial é que o **CS50x 2026 possui dublagem oficial em Português** (além de legendas e transcrições em PT-BR em [cs50.harvard.edu/x](https://cs50.harvard.edu/x/)).
+Você agora junta **o melhor dos dois mundos** sem dobrar sua carga horária (continuamos em **5 a 6 horas/semana**):
 
-Mas atenção: **fazer todos os cursos do CS50 inteiros seria uma armadilha** — consumiria mais de 1 ano e te faria gastar energia com ferramentas que o seu software nem usa (como Django ou programação de jogos). Abaixo está o **filtro cirúrgico** do que entra e do que fica de fora:
+> **Regra de Ouro do Combo CS50 + Alura:**
+> - **Harvard CS50** te dá o **fundamento profundo e o modelo mental** (*por que* as coisas funcionam: base de Ciência da Computação, `debug50`, algoritmos/memória, teoria SQL e segurança/OWASP).
+> - **Alura** entra como **prática cirúrgica em português na sua stack real** (`Prepara_System` + Console da AWS): PostgreSQL na prática, JS assíncrono, TypeScript, React + Router + TanStack Query, Testes, Linux e AWS (Custos, IAM, VPC, EC2, RDS e CloudWatch).
+> - **O que NÃO fazer:** evite fazer *Formações inteiras* da Alura no piloto automático — senão você perderá dezenas de horas com ferramentas que o seu software não usa (como **DynamoDB**, **Lightsail**, **Styled Components**, **Recoil** ou simulados longos de certificação).
+
+### 2.1. Curadoria Oficial dos Cursos Harvard CS50 (2026)
+
+A excelente notícia verificada diretamente no portal oficial é que o **CS50x 2026 possui dublagem oficial em Português** (além de legendas e transcrições em PT-BR em [cs50.harvard.edu/x](https://cs50.harvard.edu/x/)). Abaixo está o **filtro cirúrgico** do que entra e do que fica de fora:
 
 | Curso CS50 | Veredito | O que entra no Roadmap | Por quê? |
 | :--- | :--- | :--- | :--- |
@@ -47,19 +54,39 @@ Mas atenção: **fazer todos os cursos do CS50 inteiros seria uma armadilha** �
 | **CS50 AI, CS50 R, CS50 2D, CS50 Business, CS50 Lawyers** | **Ficam de fora** | — | Não ajudam no seu objetivo central agora (dominar e escalar SaaS Web + Postgres + AWS). |
 | **CS50 Mobile (React Native legado)** | **Fica de fora** | — | Curso antigo (desatualizado para o React Native moderno). Quando você for transformar o `Prepara_System` em app de loja, sua base de React/TypeScript deste roadmap te leva direto para **Expo / React Native** atual. |
 
+### 2.2. Curadoria Cirúrgica da Alura (Cursos e Fatias Selecionadas)
+
+> **Por que não colocamos Alura no Ciclo 1 (Semanas 1–5)?** De propósito! Misturar dois cursos introdutórios logo nas primeiras semanas gera sobrecarga sem ganhar profundidade. No Ciclo 1 ficamos **100% no CS50x** para fixar lógica, `debug50` e memória. Já as suas anotações anteriores da Alura em [`Alura-Web-Anotacoes.md`](./Web/Alura-Web-Anotacoes.md) entram direto em ação na **Semana 10**.
+
+| Ciclo / Semana | Curso Verificado na Alura | Modo | Papel no Roadmap (e o que pular) |
+| :--- | :--- | :--- | :--- |
+| **Ciclo 2 · Sem. 7** | [PostgreSQL: comandos DML e DDL](https://www.alura.com.br/curso-online-pgsql-comandos-dml-ddl) | **Cirúrgico** (~1h41) | Complementa CS50 SQL com schemas, `CREATE TABLE`, `INSERT/UPDATE` e transações no Postgres real. |
+| **Ciclo 2 · Sem. 8** | [PostgreSQL: administração e monitoramento](https://www.alura.com.br/curso-online-postgresql-administracao-monitoramento) | **Fatiado** | Focar só em `VACUUM`, `ANALYZE`, otimização de índices e diagnóstico de performance. |
+| **Ciclo 2 · Sem. 9** | [Administração com PostgreSQL: replicação e alta disponibilidade](https://www.alura.com.br/curso-online-administracao-postgresql-replicacao-alta-disponibilidade) | **Fatiado** | Focar em permissões/segurança prática e conceito de replicação (pular setup complexo de cluster). |
+| **Ciclo 3 · Sem. 10** | [HTTP: entendendo a web por baixo dos panos](https://www.alura.com.br/curso-online-http-entendendo-web-por-baixo-dos-panos) | **Completo** (~1h45) | Parceria prática com CS50x Week 8: inspeção HTTP, headers, status codes e HTTPS. |
+| **Ciclo 3 · Sem. 11** | [JavaScript: métodos de array](https://www.alura.com.br/curso-online-javascript-metodos-array) + [JavaScript: entendendo promises e async/await](https://www.alura.com.br/curso-online-javascript-entendendo-promises-async-await) | **Principal Prática** (~3h) | Destrava `map`/`filter`/`reduce` e código assíncrono sem instalar Django. |
+| **Ciclo 3 · Sem. 12** | [React: integrando TypeScript em projetos](https://www.alura.com.br/curso-online-react-integrando-typescript-projetos) *(+ opcional: [TypeScript na prática](https://www.alura.com.br/curso-online-typescript-pratica-projeto-completo-typescript-modulos))* | **Principal Prática** | Tipagem de `props`, `state`, `useContext` e libs em React (**pular** Recoil e Styled Components da [Formação](https://www.alura.com.br/formacao-react-ts)). |
+| **Ciclo 3 · Sem. 13** | [Hooks do React: useEffect](https://www.alura.com.br/videos/hooks-do-react-useeffect-c1533) + [React: desenvolvendo em React Router com JavaScript](https://www.alura.com.br/curso-online-React-desenvolvendo-react-router-javaScript) *(ou [conhecendo React Router](https://www.alura.com.br/curso-online-react-biblioteca-react-router))* + [React Query: gerenciando HTTP State](https://www.alura.com.br/curso-online-react-query-gerenciando-http-state) | **Principal Prática** | Encaixe 100% com a stack do `Prepara_System` (`react-router-dom` e `@tanstack/react-query`). |
+| **Ciclo 3 · Sem. 14** | [React: escrevendo seus primeiros testes com Jest e Testing Library](https://www.alura.com.br/curso-online-react-primeiros-testes-jest-testing-library) | **Cirúrgico** | Metodologia 3A e Testing Library para ler e rodar os testes do Vitest no sistema real. |
+| **Ciclo 4 · Sem. 16** | [AWS: entendendo e controlando os custos dos serviços](https://www.alura.com.br/curso-online-aws-servicos-custos) + [AWS Certification: Solution Architect Associate Parte 1](https://www.alura.com.br/curso-online-aws-certified-solutions-architect-associate-parte1) | **Completo** (Custos) + **Fatiado** (IAM) | Do curso Architect Pt.1, ver **apenas Infraestrutura AWS e IAM/Policies** (pular S3 avançado e certificação). |
+| **Ciclo 5 · Sem. 17** | [Amazon VPC: configurando redes na AWS](https://www.alura.com.br/curso-online-amazon-vpc-configurando-redes-aws) | **Principal Prática** | Subnets pública/privada, Route Tables, Security Groups e ACLs no console AWS. |
+| **Ciclo 5 · Sem. 18** | [Linux: gerenciando diretórios, arquivos, permissões e processos](https://www.alura.com.br/curso-online-linux-gerenciando-diretorios-arquivos-permissoes-processos) + [Amazon EC2: alta disponibilidade e escalabilidade](https://www.alura.com.br/curso-online-amazon-ec2-alta-disponibilidade-escalabilidade-aplicacao) | **Cirúrgico** | Terminal Linux, permissões, processos, criação de VM EC2 e acesso SSH. |
+| **Ciclo 5 · Sem. 19** | [Banco de dados na AWS: gerencie RDS e DynamoDB](https://www.alura.com.br/curso-online-banco-dados-aws-rds-dynamodB) + [Administração com PostgreSQL: backup e recuperação](https://www.alura.com.br/curso-online-administracao-postgresql-backup-recuperacao) | **Fatiado** + **Cirúrgico** | Ver **APENAS os capítulos de RDS** (**pular DynamoDB**!) + `pg_dump` e política de backup. |
+| **Ciclo 5 · Sem. 20** | [Observabilidade na AWS: utilizando o CloudWatch](https://www.alura.com.br/curso-online-observabilidade-aws-utilizando-cloudwatch) | **Completo** (~2h19) | Dashboards, métricas, centralização de logs e alarmes de faturamento/infra. |
+
 ---
 
 ## 3. Visão Geral dos 5 Ciclos (20 Semanas)
 
 Antes de começar a Semana 1, confira se você já fechou o **Ciclo 0 (Git/GitHub)**: falta apenas subir sua primeira planilha em [`05-Planilhas-e-Arquivos/`](../05-Planilhas-e-Arquivos/README.md) usando `git add`, `git commit` e `git push` (leva 10 minutos!).
 
-| Ciclo | Semanas | Foco Principal | Cursos / Fontes Base | Grande Entrega |
+| Ciclo | Semanas | Foco Principal | Cursos / Fontes Base (Combo CS50 + Alura) | Grande Entrega |
 | :--- | :--- | :--- | :--- | :--- |
-| **Ciclo 1 — Base CS & Debugging** | **Semanas 1 a 5** | Pensar como computador, depurar passo a passo, complexidade, memória e estruturas de dados | CS50x Weeks 0–6 (com estratégia adaptada) + DevTools | Primeiras fichas no `03-Diario-de-Bugs/` + mapa de tipos/memória sem medo |
-| **Ciclo 2 — Banco de Dados Profissional** | **Semanas 6 a 9** | SQL na prática, modelagem, normalização, índices, ACID, PostgreSQL, `GRANT` e limites do RLS | CS50x Week 7 + CS50 SQL Completo (Weeks 0–6) | Leitura de *migrations* reais + diagnóstico de segurança/performance no banco |
-| **Ciclo 3 — Web, JS/TS, React & Cache** | **Semanas 10 a 14** | HTTP/Network, JS assíncrono, TypeScript, React, Rotas, TanStack Query, Testes e Bugs reais | CS50x Weeks 8–9 + CS50W Weeks 5–7 + Stack `Prepara_System` | Mapa completo de fluxos no `01-Mapa-do-Sistema/` + `npm test` + 5 bugs resolvidos |
-| **Ciclo 4 — Segurança & FinOps AWS** | **Semanas 15 a 16** | Defesa em profundidade (OWASP/Firewall/TLS) + Orçamento, Free Tier, os 5 ralos de custo e IAM | CS50 Cybersecurity Weeks 0–3 + CS50W Week 8 + AWS Billing/IAM | Matriz de dados sensíveis (*Threat Model*) + Conta AWS blindada com Budgets e MFA |
-| **Ciclo 5 — Infra AWS & Migração** | **Semanas 17 a 20** | VPC, Subnets Pública/Privada, Security Groups, EC2 Linux, RDS PostgreSQL, CloudWatch e Migração | Laboratórios AWS + ponte com Redes de Computadores | Arquitetura privada testada (API na EC2 + RDS isolado + plano de migração v1) |
+| **Ciclo 1 — Base CS & Debugging** | **Semanas 1 a 5** | Pensar como computador, depurar passo a passo, complexidade, memória e estruturas de dados | **CS50x Weeks 0–6** (estratégia adaptada) + DevTools | Primeiras fichas no `03-Diario-de-Bugs/` + mapa de tipos/memória sem medo |
+| **Ciclo 2 — Banco de Dados Profissional** | **Semanas 6 a 9** | SQL na prática, modelagem, normalização, índices, ACID, PostgreSQL, `GRANT` e limites do RLS | **CS50x W7 + CS50 SQL Completo** + **Alura PostgreSQL** (DML/DDL, Admin e Segurança) | Leitura de *migrations* reais + diagnóstico de segurança/performance no banco |
+| **Ciclo 3 — Web, JS/TS, React & Cache** | **Semanas 10 a 14** | HTTP/Network, JS assíncrono, TypeScript, React, Rotas, TanStack Query, Testes e Bugs reais | **Alura** (HTTP, JS Array/Promises, React+TS, Router, React Query, Testes) + **CS50x W8–9 / CS50W W5–7** | Mapa completo de fluxos no `01-Mapa-do-Sistema/` + `npm test` + 5 bugs resolvidos |
+| **Ciclo 4 — Segurança & FinOps AWS** | **Semanas 15 a 16** | Defesa em profundidade (OWASP/Firewall/TLS) + Orçamento, Free Tier, os 5 ralos de custo e IAM | **CS50 Cybersecurity W0–3 + CS50W W8** + **Alura AWS Custos & IAM (fatiado)** | Matriz de dados sensíveis (*Threat Model*) + Conta AWS blindada com Budgets e MFA |
+| **Ciclo 5 — Infra AWS & Migração** | **Semanas 17 a 20** | VPC, Subnets Pública/Privada, Security Groups, EC2 Linux, RDS PostgreSQL, CloudWatch e Migração | **Alura Cloud/Postgres** (VPC, Linux, EC2, RDS, Backup, CloudWatch) + Redes G2 | Arquitetura privada testada (API na EC2 + RDS isolado + plano de migração v1) |
 
 ---
 
@@ -223,7 +250,8 @@ Antes de começar a Semana 1, confira se você já fechou o **Ciclo 0 (Git/GitHu
 ### Semana 7: Modelagem Limpa, Escrita Segura e Views
 
 1. **Fonte Oficial & Modo de Estudo:**
-   - [CS50 SQL — Week 2: Designing](https://cs50.harvard.edu/sql/weeks/2/) + [Week 3: Writing](https://cs50.harvard.edu/sql/weeks/3/) + [Week 4: Viewing](https://cs50.harvard.edu/sql/weeks/4/) (**Modo: Completo**, ~5h30 — aulas muito diretas, 1h15–1h30 cada).
+   - **Base (CS50):** [CS50 SQL — Week 2: Designing](https://cs50.harvard.edu/sql/weeks/2/) + [Week 3: Writing](https://cs50.harvard.edu/sql/weeks/3/) + [Week 4: Viewing](https://cs50.harvard.edu/sql/weeks/4/) (**Modo: Completo** — aulas diretas de 1h15–1h30 cada).
+   - **Complemento Prático (Alura):** [PostgreSQL: comandos DML e DDL](https://www.alura.com.br/curso-online-pgsql-comandos-dml-ddl) (~1h41 em vídeo — **foco cirúrgico** em schemas, `CREATE TABLE`, `INSERT/UPDATE` e particularidades do PostgreSQL real que o Supabase usa; ~6h no total).
 2. **Virada de Chave (Modelo Mental):**
    - Bugs graves de dados sujos (e-mail duplicado, nota negativa, registro órfão após exclusão) não deveriam depender só de um `if` no frontend — o **próprio banco deve impedir** dados inválidos com *constraints* e *migrations* organizadas.
 3. **Conteúdos-Chave da Semana:**
@@ -247,7 +275,8 @@ Antes de começar a Semana 1, confira se você já fechou o **Ciclo 0 (Git/GitHu
 ### Semana 8: Performance, Índices, Transações ACID e Concorrência no Banco
 
 1. **Fonte Oficial & Modo de Estudo:**
-   - [CS50 SQL — Week 5: Optimizing](https://cs50.harvard.edu/sql/weeks/5/) (**Modo: Completo**, ~5h).
+   - **Base (CS50):** [CS50 SQL — Week 5: Optimizing](https://cs50.harvard.edu/sql/weeks/5/) (**Modo: Completo**).
+   - **Complemento Prático (Alura):** [PostgreSQL: administração e monitoramento](https://www.alura.com.br/curso-online-postgresql-administracao-monitoramento) (**Modo: Fatiado** — focar apenas nas aulas de `VACUUM`, `ANALYZE`, otimização de índices e diagnóstico de performance no Postgres real; ~5h30 no total).
 2. **Virada de Chave (Modelo Mental):**
    - Quando um banco fica lento ou grava metade de uma operação (ex.: cobra no cartão, mas não libera o plano do usuário), o problema quase sempre é falta de **índice**, **transação atômica** ou controle de **condição de corrida**.
 3. **Conteúdos-Chave da Semana:**
@@ -270,7 +299,8 @@ Antes de começar a Semana 1, confira se você já fechou o **Ciclo 0 (Git/GitHu
 ### Semana 9: Escalando PostgreSQL, Permissões (`GRANT`/RLS) e SQL Injection
 
 1. **Fonte Oficial & Modo de Estudo:**
-   - [CS50 SQL — Week 6: Scaling](https://cs50.harvard.edu/sql/weeks/6/) (**Modo: Completo**, ~5h) + estudo focado de **PostgreSQL & RLS (Row Level Security)**.
+   - **Base (CS50):** [CS50 SQL — Week 6: Scaling](https://cs50.harvard.edu/sql/weeks/6/) (**Modo: Completo**) + estudo focado de **PostgreSQL & RLS (Row Level Security)**.
+   - **Complemento Prático (Alura):** [Administração com PostgreSQL: replicação e alta disponibilidade](https://www.alura.com.br/curso-online-administracao-postgresql-replicacao-alta-disponibilidade) (**Modo: Fatiado** — focar em permissões/segurança prática no PostgreSQL e no conceito de replicação, sem entrar em configurações complexas de cluster agora; ~5h30 no total).
 2. **Virada de Chave (Modelo Mental):**
    - Aqui nasce a clareza técnica para sua futura migração da AWS: você vai entender exatamente **o que é o PostgreSQL** (o motor por trás do Supabase e do AWS RDS), **o que o RLS protege**, **onde o RLS NÃO é suficiente sozinho** e como ataques de *SQL Injection* acontecem.
 3. **Conteúdos-Chave da Semana:**
@@ -297,7 +327,8 @@ Antes de começar a Semana 1, confira se você já fechou o **Ciclo 0 (Git/GitHu
 ### Semana 10: Como a Web Conversa: HTTP, DevTools Network, HTML/CSS e DOM
 
 1. **Fonte Oficial & Modo de Estudo:**
-   - [CS50x 2026 — Week 8: HTML, CSS, JavaScript](https://cs50.harvard.edu/x/weeks/8/) (**Modo: Completo**, ~5h30).
+   - **Base (CS50):** [CS50x 2026 — Week 8: HTML, CSS, JavaScript](https://cs50.harvard.edu/x/weeks/8/) (**Modo: Completo**, focado na visão integrada de TCP/IP, HTTP, HTML, CSS e DOM).
+   - **Parceria Prática (Alura):** [HTTP: entendendo a web por baixo dos panos](https://www.alura.com.br/curso-online-http-entendendo-web-por-baixo-dos-panos) (~1h45 em vídeo — inspeção HTTP, headers, status codes e HTTPS; **aproveite para revisar suas anotações anteriores em [`Alura-Web-Anotacoes.md`](./Web/Alura-Web-Anotacoes.md)**, ~6h no total com DevTools).
 2. **Virada de Chave (Modelo Mental):**
    - O navegador e o servidor são dois computadores separados trocando "envelopes digitais" (requisições e respostas HTTP). A aba **Network (Rede)** do F12 é a câmera de raio-X dessa conversa: depois desta semana, quando uma tela não salvar ou der erro, você nunca mais vai chutar se a culpa é do visual (Frontend) ou do servidor/banco (Backend).
 3. **Conteúdos-Chave da Semana:**
@@ -321,7 +352,8 @@ Antes de começar a Semana 1, confira se você já fechou o **Ciclo 0 (Git/GitHu
 ### Semana 11: JavaScript Moderno & Assincronismo (`async`/`await` e Promises)
 
 1. **Fonte Oficial & Modo de Estudo:**
-   - [CS50W — Week 5: JavaScript](https://cs50.harvard.edu/web/weeks/5/) (**Modo: Cirúrgico** — aula completa de JS, Eventos, DOM, Local Storage e APIs/`fetch`, ~5h30 com prática). *(O projeto do curso usa Django por trás, então faça exercícios isolados de JS/Fetch no navegador/Node sem instalar Django!)*
+   - **Principal Prática (Alura):** [JavaScript: métodos de array](https://www.alura.com.br/curso-online-javascript-metodos-array) (~1h38 em vídeo: `forEach`, `map`, `filter`, `reduce`) + [JavaScript: entendendo promises e async/await](https://www.alura.com.br/curso-online-javascript-entendendo-promises-async-await) (~1h26 em vídeo — **cirúrgico** para destravar código assíncrono!).
+   - **Apoio (CS50):** [CS50W — Week 5: JavaScript](https://cs50.harvard.edu/web/weeks/5/) (**Modo: Cirúrgico** — assistir ao trecho de Eventos, DOM e Local Storage, sem instalar Django; ~5h30 a 6h no total).
 2. **Virada de Chave (Modelo Mental):**
    - No Python/C básico, a linha 2 espera a linha 1 terminar. Na Web, chamadas de rede demoram centenas de milissegundos e **não podem congelar a tela do usuário**. Por isso o JavaScript trabalha de forma **assíncrona** com **Promises** — e esquecer um `await` é uma das maiores causas de `undefined` e bugs fantasma em apps React!
 3. **Conteúdos-Chave da Semana:**
@@ -345,7 +377,8 @@ Antes de começar a Semana 1, confira se você já fechou o **Ciclo 0 (Git/GitHu
 ### Semana 12: TypeScript Sem Medo & Fundamentos de React
 
 1. **Fonte Oficial & Modo de Estudo:**
-   - [CS50W — Week 6: User Interfaces](https://cs50.harvard.edu/web/weeks/6/) (**Modo: Cirúrgico** — focar em *Single-Page Applications* e na introdução ao **React**, ~5h30 com prática TypeScript + React local). *(Não precisa fazer o Project 3 Mail em Django — o foco é entender SPA + Componentes + Estado).*
+   - **Principal Prática (Alura):** [React: integrando TypeScript em projetos](https://www.alura.com.br/curso-online-react-integrando-typescript-projetos) (**Modo: Cirúrgico** — tipagem de `props`, `state`, `useContext`, interfaces e libs; parte da [Formação React com TypeScript](https://www.alura.com.br/formacao-react-ts), mas **pule** cursos da formação sobre Recoil ou Styled Components porque seu sistema usa TanStack Query + Tailwind!). *(Extra opcional se quiser base de TS puro antes: [TypeScript na prática: implemente um projeto completo com TypeScript e módulos](https://www.alura.com.br/curso-online-typescript-pratica-projeto-completo-typescript-modulos)).*
+   - **Apoio Conceitual (CS50):** [CS50W — Week 6: User Interfaces](https://cs50.harvard.edu/web/weeks/6/) (**Modo: Fatiado** — assistir apenas à parte de *Single-Page Applications* e introdução ao **React**, sem fazer o Project 3 Mail em Django; ~6h no total com leitura local).
 2. **Virada de Chave (Modelo Mental):**
    - **TypeScript não é seu inimigo atrapalhando com sublinhados vermelhos** — ele é um "revisor de contratos" que encontra erros de digitação, campos `undefined` e tipos errados **antes do usuário ver a tela quebrar** (**conexão direta com Paradigmas Aula 08: Sistemas de Tipos e Contratos!**). E **React** é simplesmente uma função que transforma **Estado (dados)** em **Interface (HTML/JSX)**.
 3. **Conteúdos-Chave da Semana:**
@@ -369,7 +402,10 @@ Antes de começar a Semana 1, confira se você já fechou o **Ciclo 0 (Git/GitHu
 ### Semana 13: React na Vida Real: `useEffect`, Rotas, Contexto e Cache (TanStack Query)
 
 1. **Fonte Oficial & Modo de Estudo:**
-   - **Módulo Prático da Stack Real do `Prepara_System`** (baseado nas documentações oficiais de React, React Router v6 e TanStack Query v5 + leitura guiada local, ~6h).
+   - **Principal Prática (Alura — encaixe exato da sua stack!):**
+     - [Hooks do React: useEffect](https://www.alura.com.br/videos/hooks-do-react-useeffect-c1533) *(Alura+ rápido para destravar dependências)*.
+     - [React: desenvolvendo em React Router com JavaScript](https://www.alura.com.br/curso-online-React-desenvolvendo-react-router-javaScript) *(ou [React: conhecendo a biblioteca React Router](https://www.alura.com.br/curso-online-react-biblioteca-react-router) — foco em rotas, parâmetros dinâmicos e navegação SPA)*.
+     - [React Query: gerenciando HTTP State](https://www.alura.com.br/curso-online-react-query-gerenciando-http-state) *(usa exatamente `@tanstack/react-query` e `QueryClient` — foco nas aulas de `useQuery`, `useMutation` e invalidação de cache; ~4h de vídeo fatiado + ~2h de mapeamento no `Prepara_System`)*.
 2. **Virada de Chave (Modelo Mental):**
    - A maioria dos bugs bizarros de sistemas React modernos ("cliquei em salvar, deu sucesso, mas o número antigo continuou na tela até eu dar F5!" ou "a página travou num loop infinito de requisições!") mora em dois lugares: **array de dependências do `useEffect`** e **cache do TanStack Query**.
 3. **Conteúdos-Chave da Semana:**
@@ -394,8 +430,8 @@ Antes de começar a Semana 1, confira se você já fechou o **Ciclo 0 (Git/GitHu
 ### Semana 14: Backend (Modelo Mental), Testes Automatizados e Maratona de Debugging Real
 
 1. **Fonte Oficial & Modo de Estudo:**
-   - [CS50x 2026 — Week 9: Flask](https://cs50.harvard.edu/x/weeks/9/) (**Modo: Conceitual Guiado** — assistir à aula para fixar o modelo mental de **Servidor Backend**: rotas no servidor, `request`/`response`, sessões, cookies e APIs; não precisa fazer os psets de Flask).
-   - [CS50W — Week 7: Testing, CI/CD](https://cs50.harvard.edu/web/weeks/7/) (**Modo: Cirúrgico** — focar nos conceitos de *Assert*, *Unit Testing*, *GitHub Actions* e introdução ao *Docker*, ~5h30 com prática local).
+   - **Prática de Testes (Alura — Principal):** [React: escrevendo seus primeiros testes com Jest e Testing Library](https://www.alura.com.br/curso-online-react-primeiros-testes-jest-testing-library) (**Modo: Cirúrgico** — focar na metodologia 3A e na sintaxe `describe`/`it`/`expect`/`render`/`screen` com Testing Library, que é praticamente idêntica ao **Vitest** do `Prepara_System`; **pular** a parte de Cypress/E2E se o tempo apertar).
+   - **Modelo Mental Backend & CI/CD (CS50):** [CS50x 2026 — Week 9: Flask](https://cs50.harvard.edu/x/weeks/9/) (**Modo: Conceitual Guiado** — apenas assistir para entender rotas no servidor, `request`/`response`, sessões, cookies e APIs; **sem** fazer psets de Flask) + [CS50W — Week 7: Testing, CI/CD](https://cs50.harvard.edu/web/weeks/7/) (**Modo: Cirúrgico** — focar nos conceitos de *Assert*, *GitHub Actions* e *Docker*, ~6h no total com prática).
 2. **Virada de Chave (Modelo Mental):**
    - **Código que roda no navegador do usuário pertence ao usuário** (ele pode abrir o F12 e ver ou alterar tudo!). Regras críticas, pagamentos, permissões e segredos precisam morar num **servidor (Backend)**. E **testes automatizados** são a rede de segurança para você mexer num arquivo sem medo de quebrar o sistema inteiro.
 3. **Conteúdos-Chave da Semana:**
@@ -445,7 +481,8 @@ Antes de começar a Semana 1, confira se você já fechou o **Ciclo 0 (Git/GitHu
 ### Semana 16: FinOps & Blindagem de Conta AWS *(Antes de ligar qualquer servidor!)*
 
 1. **Fonte Oficial & Modo de Estudo:**
-   - **Módulo Especial de Custos AWS (FinOps) + IAM** — Documentação oficial AWS Billing / Budgets / Free Tier / IAM + simulações no **AWS Pricing Calculator** (~5h).
+   - **Principal Prática (Alura):** [AWS: entendendo e controlando os custos dos serviços](https://www.alura.com.br/curso-online-aws-servicos-custos) (**Modo: Completo** — direto ao ponto de controle de custos) + [AWS Certification: Solution Architect Associate Parte 1](https://www.alura.com.br/curso-online-aws-certified-solutions-architect-associate-parte1) (**Modo: Fatiado** — assistir **APENAS os módulos de Infraestrutura AWS e IAM/Policies**; **pular** S3 avançado e simulados de certificação).
+   - **Apoio / Prática:** Documentação oficial AWS Billing/Budgets/Free Tier + simulações no **AWS Pricing Calculator** (~5h no total).
 2. **Virada de Chave (Modelo Mental):**
    - O maior medo de quem entra na AWS é acordar com uma fatura surpresa de centenas de dólares porque esqueceu um recurso ligado. Na nuvem, **governo de custos e segurança de conta vêm ANTES da primeira máquina virtual**.
 3. **Conteúdos-Chave da Semana:**
@@ -479,7 +516,8 @@ Antes de começar a Semana 1, confira se você já fechou o **Ciclo 0 (Git/GitHu
 ### Semana 17: Redes na AWS: VPC, Subnets (Pública vs. Privada) e Firewall (Security Groups)
 
 1. **Fonte Oficial & Modo de Estudo:**
-   - **Módulo Hands-on AWS VPC** + revisão conectada de [`Resumo-Completo-G2-Redes.md`](../Faculdade/Redes-de-Computadores/Resumo-Completo-G2-Redes.md) (~5h30).
+   - **Principal Prática (Alura):** [Amazon VPC: configurando redes na AWS](https://www.alura.com.br/curso-online-amazon-vpc-configurando-redes-aws) (**Modo: Completo/Focado** — ambientes públicos e privados, Route Tables, Security Groups e ACLs, ~3h).
+   - **Apoio / Conexão:** revisão conectada de [`Resumo-Completo-G2-Redes.md`](../Faculdade/Redes-de-Computadores/Resumo-Completo-G2-Redes.md) + laboratório na AWS (~2h30).
 2. **Virada de Chave (Modelo Mental):**
    - Tudo o que você tirou **10/10 nos exercícios de Redes na faculdade** (CIDR `/24` e `/26`, tabela de roteamento com *longest prefix match*, rota padrão `0.0.0.0/0`, NAT e portas TCP) **é exatamente o painel de Redes (VPC) da AWS!** Você não está começando do zero aqui — você já sabe a teoria por trás!
 3. **Conteúdos-Chave da Semana:**
@@ -505,7 +543,7 @@ Antes de começar a Semana 1, confira se você já fechou o **Ciclo 0 (Git/GitHu
 ### Semana 18: Máquinas Virtuais (EC2), Linux Essencial, SSH e API no Ar
 
 1. **Fonte Oficial & Modo de Estudo:**
-   - **Módulo Hands-on AWS EC2 + Administração Linux Essencial** (~6h).
+   - **Principal Prática (Alura):** [Linux: gerenciando diretórios, arquivos, permissões e processos](https://www.alura.com.br/curso-online-linux-gerenciando-diretorios-arquivos-permissoes-processos) (**Modo: Cirúrgico** — foco em terminal, permissões e processos) + [Amazon EC2: alta disponibilidade e escalabilidade em uma aplicação](https://www.alura.com.br/curso-online-amazon-ec2-alta-disponibilidade-escalabilidade-aplicacao) (**Modo: Cirúrgico** — foco em criação, acesso SSH e gestão da instância EC2, sem se aprofundar agora em auto-scaling multi-região, ~3h + ~3h de laboratório).
 2. **Virada de Chave (Modelo Mental):**
    - Uma EC2 não é um bicho de sete cabeças: é apenas um computador Linux alugado na nuvem, sem monitor e sem mouse, que você controla pelo terminal usando criptografia assimétrica (**chave SSH**). E saber olhar logs e processos no Linux é o equivalente backend de abrir o F12 no navegador.
 3. **Conteúdos-Chave da Semana:**
@@ -531,7 +569,7 @@ Antes de começar a Semana 1, confira se você já fechou o **Ciclo 0 (Git/GitHu
 ### Semana 19: Banco de Dados Profissional (AWS RDS PostgreSQL) & Manutenção Real
 
 1. **Fonte Oficial & Modo de Estudo:**
-   - **Módulo Hands-on AWS RDS PostgreSQL + Manutenção & Backup** (~6h).
+   - **Principal Prática (Alura):** [Banco de dados na AWS: gerencie RDS e DynamoDB](https://www.alura.com.br/curso-online-banco-dados-aws-rds-dynamodB) (**Modo: Fatiado** — assistir **APENAS aos capítulos de RDS** e **pular DynamoDB**, pois o banco do sistema é PostgreSQL relacional) + [Administração com PostgreSQL: backup e recuperação](https://www.alura.com.br/curso-online-administracao-postgresql-backup-recuperacao) (**Modo: Cirúrgico** — foco em `pg_dump`, política de backup e recuperação, ~3h no total + ~3h de laboratório).
 2. **Virada de Chave (Modelo Mental):**
    - Você **pode** instalar PostgreSQL manualmente dentro de uma EC2, mas terá que cuidar sozinha de patches de segurança, disco cheio, failover e backup. O **AWS RDS** automatiza o trabalho operacional pesado do banco — mas a responsabilidade por **isolamento de rede, senha/acesso, janela de manutenção e testar restauração** continua sendo sua!
 3. **Conteúdos-Chave da Semana:**
@@ -562,7 +600,8 @@ Antes de começar a Semana 1, confira se você já fechou o **Ciclo 0 (Git/GitHu
 ### Semana 20: Observabilidade (CloudWatch) & Plano Mestre de Migração (Supabase → AWS)
 
 1. **Fonte Oficial & Modo de Estudo:**
-   - **Módulo Capstone: CloudWatch + Arquitetura de Migração & Defesa em Profundidade** (~6h).
+   - **Principal Prática (Alura):** [Observabilidade na AWS: utilizando o CloudWatch](https://www.alura.com.br/curso-online-observabilidade-aws-utilizando-cloudwatch) (**Modo: Completo**, ~2h19 em vídeo — direto ao ponto de Dashboards, Métricas, Alarmes de Billing/Infra e Logs).
+   - **Capstone:** Arquitetura de Migração & Defesa em Profundidade + laboratório prático (~3h30).
 2. **Virada de Chave (Modelo Mental):**
    - Você fechou o ciclo completo: sabe investigar tela (DevTools), código (JS/TS/React/TanStack Query), banco (SQL/PostgreSQL/Índices/ACID/RLS), segurança (OWASP/TLS/Firewall), custos (FinOps/Budgets) e nuvem (VPC/EC2/RDS). Agora você não migra "no susto": você desenha uma **arquitetura híbrida ou completa**, monitorada por métricas e com plano de retorno (*rollback*).
 3. **Conteúdos-Chave da Semana:**
