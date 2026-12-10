@@ -13,7 +13,7 @@ Ele foi organizado para funcionar tanto **direto no GitHub** quanto aberto como 
 | :--- | :--- |
 | [`00-Guia-do-Zero/`](./00-Guia-do-Zero/) | Guias passo a passo sem jargão difícil: como usar Git/GitHub, glossário traduzido para português humano e como abrir tudo no Obsidian. |
 | [`01-Mapa-do-Sistema/`](./01-Mapa-do-Sistema/) | Suas anotações e diagramas de como o seu software funciona (da tela até o banco de dados). |
-| [`02-Trilha-de-Fundamentos/`](./02-Trilha-de-Fundamentos/) | Trilha progressiva (com checklist) + suas anotações de **Web** (`Web/Alura-Web-Anotacoes.md`) e **Python** (`Python/`). |
+| [`02-Trilha-de-Fundamentos/`](./02-Trilha-de-Fundamentos/) | [`Roadmap-Semanal-Completo.md`](./02-Trilha-de-Fundamentos/Roadmap-Semanal-Completo.md) (20 semanas: CS50 + Web/SQL + AWS) + painel [`Trilha-Anti-Vibecoding.md`](./02-Trilha-de-Fundamentos/Trilha-Anti-Vibecoding.md) + anotações de **Web** e **Python**. |
 | [`03-Diario-de-Bugs/`](./03-Diario-de-Bugs/) | O lugar mais valioso para aprender a debugar: ficha pronta para registrar cada erro que você investigar. |
 | [`04-Evolucao/`](./04-Evolucao/) | Seu diário semanal de progresso: o que aprendeu, o que travou e próximos passos. |
 | [`05-Planilhas-e-Arquivos/`](./05-Planilhas-e-Arquivos/) | Pasta dedicada para guardar suas planilhas de estudo/acompanhamento (`.csv` ou `.xlsx`) e arquivos de apoio. |

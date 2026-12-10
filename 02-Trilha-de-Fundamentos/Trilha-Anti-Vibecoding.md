@@ -1,57 +1,70 @@
-# Trilha Anti-Vibecoding (Do Zero ao Debugging)
+# Trilha Anti-Vibecoding — Painel de Controle (20 Semanas)
 
-Marque `[x]` somente quando você conseguir **explicar com suas palavras** ou **fazer sozinha sem copiar pronto**.
+> **Guia completo semana a semana (conceitos, aulas do CS50, laboratórios e critérios de domínio):** abra [`Roadmap-Semanal-Completo.md`](./Roadmap-Semanal-Completo.md).  
+> Este arquivo funciona como o seu **painel de acompanhamento rápido**. Marque `[x]` somente quando você conseguir **explicar com suas palavras** ou **fazer sozinha sem copiar pronto**.
 
 ---
 
-## Fase 0 — Perder o medo do Terminal e do Git
+## Ciclo 0 — Pré-requisito: Perder o Medo do Terminal e do Git
 - [x] Entender a diferença entre Git e GitHub
 - [x] Clonar um repositório no computador (`git clone`)
 - [x] Subir arquivos usando `git status`, `git add`, `git commit`, `git push`
 - [x] Puxar atualizações da nuvem com `git pull`
 - [x] Fazer merge de um Pull Request no GitHub
-- [ ] Subir uma planilha em `05-Planilhas-e-Arquivos/` pelo Git
+- [ ] Subir uma planilha em [`05-Planilhas-e-Arquivos/`](../05-Planilhas-e-Arquivos/README.md) pelo Git
 
-## Fase 1 — Raio-X do Navegador (DevTools)
-- [ ] Abrir o DevTools (F12) no site rodando
-- [ ] Ler uma mensagem de erro vermelha na aba **Console** e achar o arquivo e a linha
-- [ ] Abrir a aba **Network (Rede)** e identificar uma chamada que falhou (`400`, `401`, `403`, `404`, `500`)
-- [ ] Inspecionar o que o site enviou (*Payload*) e o que o servidor respondeu (*Response*)
+---
 
-## Fase 2 — Ler Código JavaScript e TypeScript sem Travar
-- [ ] Variáveis (`const` vs `let`), tipos básicos (string, number, boolean), objetos `{}` e listas `[]`
-- [ ] Funções (normais e arrow functions `() => {}`) e parâmetros
-- [ ] Condições (`if/else`, ternário `? :`, `&&`) e loops/métodos de lista (`.map`, `.filter`, `.find`)
-- [ ] Código assíncrono: entender o que `async`, `await` e `Promise` fazem (por que às vezes o dado vem `undefined`!)
-- [ ] TypeScript básico: ler uma mensagem de erro de tipo em vez de ignorar
+## Ciclo 1 — Base de Computação & Debugging Sistemático (Semanas 1 a 5)
+> Detalhes completos: [Ciclo 1 no Roadmap Semanal](./Roadmap-Semanal-Completo.md#ciclo-1--pensar-como-computador--aprender-a-debugar-semanas-1-a-5)
 
-## Fase 3 — Como o React Funciona no Meu Software
-- [ ] O que é um Componente e o que são `props`
-- [ ] O que é Estado (`useState`) e por que a tela só muda quando o estado muda
-- [ ] O que faz um `useEffect` (e por que ele às vezes entra em loop ou não roda na hora certa)
-- [ ] Rotas (`react-router-dom`): como um endereço URL vira uma tela
-- [ ] TanStack Query: o que são `queryKey`, `useQuery`, `useMutation` e `invalidateQueries` (cache!)
+- [ ] **Semana 1 (`CS50x Week 0` + DevTools 101):** Binário/ASCII/RGB, algoritmos, pseudocódigo, abstração e abrir F12 (`Elements` + `Console`) no sistema rodando
+- [ ] **Semana 2 (`CS50x Week 1`):** Compilação, tipos estritos, escopo de variáveis, `if/loops/funções`, *Integer Overflow*, imprecisão de ponto flutuante e CLI Linux básica
+- [ ] **Semana 3 (`CS50x Week 2` — Debugging):** `debug50` (breakpoints, *Step Over/Into*), *Rubber Duck Debugging*, arrays/strings, breakpoints no DevTools e **1ª ficha** em `03-Diario-de-Bugs/`
+- [ ] **Semana 4 (`CS50x Weeks 3–4`):** Busca linear vs. binária, Big-O, recursão/*Stack Overflow*, ponteiros/referências, Stack vs. Heap e por que *aliasing*/mutação quebra o React
+- [ ] **Semana 5 (`CS50x Weeks 5–6`):** Stacks, Queues, Linked Lists, Trees, Hash Tables e comparação prática com Python (`try/except`, listas, dicionários)
 
-## Fase 4 — Banco de Dados, Permissões e Debugging Real
-- [ ] Como o Frontend conversa com o Supabase
-- [ ] O que é RLS (*Row Level Security*) e por que um dado pode "sumir" mesmo existindo no banco
-- [ ] Rodar testes automatizados localmente (`npm test`) e ler quando um teste falha
-- [ ] Investigar e registrar pelo menos **5 bugs reais** em `03-Diario-de-Bugs/`
+---
 
-## Fase 5 — AWS: Infraestrutura, Banco, Segurança e Custos (Escalando o `Prepara_System`)
+## Ciclo 2 — Banco de Dados Profissional: SQL, Performance & Postgres (Semanas 6 a 9)
+> Detalhes completos: [Ciclo 2 no Roadmap Semanal](./Roadmap-Semanal-Completo.md#ciclo-2--banco-de-dados-de-verdade-sql-modelagem-performance--escala-semanas-6-a-9)
 
-### 5.1 — Entender e Controlar os Custos da AWS *(começar por aqui antes de ligar qualquer máquina!)*
-- [ ] Configurar **AWS Budgets** e alertas de faturamento por e-mail/SMS (ex.: avisar se passar de US\$ 5 ou US\$ 10)
-- [ ] Entender o **AWS Free Tier** (o que é grátis por 12 meses, o que é sempre grátis e o que cobra desde o minuto 1)
-- [ ] Usar o **AWS Pricing Calculator** e o **Cost Explorer** para estimar custos antes de subir infraestrutura
-- [ ] Conhecer os 5 maiores "ralos" de dinheiro na AWS: **EC2/RDS ligados 24/7**, **NAT Gateway**, **tráfego de saída (*Data Transfer Out*)**, **IPs públicos elásticos ociosos** e **volumes EBS/snapshots esquecidos**
-- [ ] Saber comparar custo real de **AWS (EC2 + RDS + VPC)** vs. plataformas gerenciadas (Supabase/Vercel) conforme o número de usuários cresce
+- [ ] **Semana 6 (`CS50x Week 7` + `CS50 SQL Weeks 0–1`):** `SELECT`, `WHERE`, `IS NULL`, `GROUP BY`, `HAVING`, relacionamentos 1:1 / 1:N / N:N, PK/FK e `INNER`/`LEFT JOIN`
+- [ ] **Semana 7 (`CS50 SQL Weeks 2–4`):** Normalização, `CREATE`/`ALTER TABLE`, *constraints* (`NOT NULL`, `UNIQUE`, `CHECK`), `INSERT/UPDATE/DELETE`, *Soft Delete*, `VIEW`s e ler *migrations* reais
+- [ ] **Semana 8 (`CS50 SQL Week 5`):** `CREATE INDEX`, `EXPLAIN QUERY PLAN`, B-Trees, transações **ACID** (`BEGIN/COMMIT/ROLLBACK`), *locks* e *race conditions*
+- [ ] **Semana 9 (`CS50 SQL Week 6` + Postgres/RLS):** PostgreSQL, escala vertical vs. *Read Replicas*, `GRANT`/`REVOKE`, *SQL Injection* (*Prepared Statements*) e limites reais do **RLS**
 
-### 5.2 — Infraestrutura, Máquinas Virtuais, Banco e Firewall na AWS
-- [ ] **IAM (Identidade e Permissões):** criar usuário administrativo com MFA, nunca usar a conta *root* no dia a dia e aplicar princípio do menor privilégio
-- [ ] **VPC, Subnets (Pública vs. Privada) e Security Groups (Firewall):** isolar o banco de dados em uma **subnet privada** (sem acesso direto da internet) e liberar portas apenas para a API/backend
-- [ ] **EC2 (Máquinas Virtuais Linux):** criar instância, acessar via **SSH**, atualizar SO, configurar firewall e subir um serviço real
-- [ ] **RDS (PostgreSQL gerenciado):** manutenção de banco, backups automáticos, *Point-in-Time Recovery*, criptografia em repouso (KMS) e em trânsito (SSL/TLS)
-- [ ] **Arquitetura de Migração (Supabase → AWS):** entender defesa em profundidade (Firewall/VPC + Backend/API + RLS), tirar acesso direto do navegador a dados sensíveis e planejar migração segura (`pg_dump` / migrações)
-- [ ] **CloudWatch:** acompanhar logs, uso de CPU/memória/disco e criar alarmes antes de o sistema cair
+---
 
+## Ciclo 3 — Web Moderna, JS/TS, React & Debugging Real (Semanas 10 a 14)
+> Detalhes completos: [Ciclo 3 no Roadmap Semanal](./Roadmap-Semanal-Completo.md#ciclo-3--web-moderna-javascript-typescript-e-react-no-código-real-semanas-10-a-14)
+
+- [ ] **Semana 10 (`CS50x Week 8` + Network F12):** HTTP (`GET`/`POST`), headers/payload/response, Status Codes (`200`, `301`, `400`, `401`, `403`, `404`, `500`), `curl`, HTML/CSS/DOM e raio-X de 3 ações reais no Network
+- [ ] **Semana 11 (`CS50W Week 5` + JS Moderno):** `const`/`let`, arrow functions `() => {}`, desestruturação, `{ ...spread }`, `.map`/`.filter`/`.find`, closures, Event Loop, `Promise`, `async`/`await` e `try`/`catch`
+- [ ] **Semana 12 (`CS50W Week 6` + TypeScript & React):** SPA, `type`/`interface`, ler erros do `tsc` sem apelar para `any`, JSX, componentes, `props`, `useState` e listas com `key`
+- [ ] **Semana 13 (Stack `Prepara_System`):** `useEffect` (dependências sem loop), `react-router-dom` (rotas protegidas e dinâmicas), Context e **TanStack Query** (`queryKey`, `useQuery`, `useMutation`, `invalidateQueries`)
+- [ ] **Semana 14 (`CS50x Week 9` + `CS50W Week 7` + Vitest):** Modelo mental de Backend/API, rodar `npm test` (Vitest) lendo falhas, introdução a CI/CD & Docker e fechar **5 bugs reais investigados** em `03-Diario-de-Bugs/`
+
+---
+
+## Ciclo 4 — Segurança de Aplicações & FinOps na AWS (Semanas 15 a 16)
+> Detalhes completos: [Ciclo 4 no Roadmap Semanal](./Roadmap-Semanal-Completo.md#ciclo-4--segurança-de-aplicações--finops-na-aws-semanas-15-a-16)
+
+- [ ] **Semana 15 (`CS50 Cybersecurity Weeks 0–3` + `CS50W Week 8`):** AuthN vs. AuthZ, MFA, *hashing + salting*, TLS/HTTPS em trânsito vs. repouso, OWASP (XSS, CSRF, SQLi), validação client vs. server e *Threat Model* simples de dados sensíveis
+- [ ] **Semana 16 (FinOps & IAM — *antes de ligar qualquer máquina!*):**
+  - [ ] **IAM (Identidade e Permissões):** ativar MFA no *root*, criar usuário admin com MFA, nunca usar *root* no dia a dia e aplicar menor privilégio
+  - [ ] Configurar **AWS Budgets** e alertas de faturamento por e-mail/SMS (ex.: avisar se passar de US\$ 1, US\$ 5 ou US\$ 10)
+  - [ ] Entender o **AWS Free Tier** (12 meses vs. sempre grátis vs. o que cobra desde o minuto 1)
+  - [ ] Usar o **AWS Pricing Calculator** e o **Cost Explorer** para estimar custos antes de subir infraestrutura
+  - [ ] Conhecer os 5 maiores "ralos" de dinheiro na AWS: **EC2/RDS ligados 24/7**, **NAT Gateway**, **Data Transfer Out**, **IPs públicos/Elásticos ociosos** e **volumes EBS/snapshots esquecidos**
+  - [ ] Comparar custo real de **AWS (EC2 + RDS + VPC)** vs. plataformas gerenciadas (Supabase/Vercel) conforme o número de usuários cresce
+
+---
+
+## Ciclo 5 — Infraestrutura AWS na Prática: Redes, VMs, RDS & Migração (Semanas 17 a 20)
+> Detalhes completos: [Ciclo 5 no Roadmap Semanal](./Roadmap-Semanal-Completo.md#ciclo-5--infraestrutura-aws-na-prática-redes-vms-rds--migração-segura-semanas-17-a-20)
+
+- [ ] **Semana 17 (VPC, Subnets & Firewall):** conectar CIDR/rotas de Redes com **VPC**, isolar banco em **subnet privada** (sem acesso direto da internet) e configurar **Security Groups** e NACLs liberando porta apenas para a API/backend
+- [ ] **Semana 18 (EC2 Linux, SSH & API):** criar VM Linux, acessar via **SSH** (ou SSM), atualizar SO, usar `tail -f`/`htop`/`df -h`/`ss -tulpn`, configurar firewall + `systemd` + HTTPS e desligar/terminar limpo sem sobras
+- [ ] **Semana 19 (RDS PostgreSQL & Manutenção):** provisionar RDS na subnet privada, testar bloqueio externo de firewall, backups automáticos, *Point-in-Time Recovery* (PITR), criptografia em repouso (**KMS**) e em trânsito (**SSL/TLS**)
+- [ ] **Semana 20 (CloudWatch & Migração Supabase → AWS):** acompanhar logs e métricas (CPU/memória/disco/conexões) com alarmes no **CloudWatch** e desenhar o **Plano de Migração v1** com defesa em profundidade (Firewall/VPC + Backend/API + RLS) e rollback seguro (`pg_dump` / migrações)
