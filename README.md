@@ -17,6 +17,7 @@ Ele foi organizado para funcionar tanto **direto no GitHub** quanto aberto como 
 | [`03-Diario-de-Bugs/`](./03-Diario-de-Bugs/) | O lugar mais valioso para aprender a debugar: ficha pronta para registrar cada erro que você investigar. |
 | [`04-Evolucao/`](./04-Evolucao/) | Seu diário semanal de progresso: o que aprendeu, o que travou e próximos passos. |
 | [`05-Planilhas-e-Arquivos/`](./05-Planilhas-e-Arquivos/) | Pasta dedicada para guardar suas planilhas de estudo/acompanhamento (`.csv` ou `.xlsx`) e arquivos de apoio. |
+| [`ANOTACOES/`](./ANOTACOES/) | Caderno livre de anotações organizado em subpastas para cada módulo do treinamento (do Ciclo 0 de Git até o Ciclo 6 de IA/RAG/GraphRAG/MCP). |
 | [`Arquivo-Python/`](./Arquivo-Python/) | Todos os seus exercícios de Python reunidos (Curso em Vídeo, Faculdade, Nélio e TIC Formações). |
 
 ---
