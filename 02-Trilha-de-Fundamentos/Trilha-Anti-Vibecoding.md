@@ -37,3 +37,21 @@ Marque `[x]` somente quando você conseguir **explicar com suas palavras** ou **
 - [ ] O que é RLS (*Row Level Security*) e por que um dado pode "sumir" mesmo existindo no banco
 - [ ] Rodar testes automatizados localmente (`npm test`) e ler quando um teste falha
 - [ ] Investigar e registrar pelo menos **5 bugs reais** em `03-Diario-de-Bugs/`
+
+## Fase 5 — AWS: Infraestrutura, Banco, Segurança e Custos (Escalando o `Prepara_System`)
+
+### 5.1 — Entender e Controlar os Custos da AWS *(começar por aqui antes de ligar qualquer máquina!)*
+- [ ] Configurar **AWS Budgets** e alertas de faturamento por e-mail/SMS (ex.: avisar se passar de US\$ 5 ou US\$ 10)
+- [ ] Entender o **AWS Free Tier** (o que é grátis por 12 meses, o que é sempre grátis e o que cobra desde o minuto 1)
+- [ ] Usar o **AWS Pricing Calculator** e o **Cost Explorer** para estimar custos antes de subir infraestrutura
+- [ ] Conhecer os 5 maiores "ralos" de dinheiro na AWS: **EC2/RDS ligados 24/7**, **NAT Gateway**, **tráfego de saída (*Data Transfer Out*)**, **IPs públicos elásticos ociosos** e **volumes EBS/snapshots esquecidos**
+- [ ] Saber comparar custo real de **AWS (EC2 + RDS + VPC)** vs. plataformas gerenciadas (Supabase/Vercel) conforme o número de usuários cresce
+
+### 5.2 — Infraestrutura, Máquinas Virtuais, Banco e Firewall na AWS
+- [ ] **IAM (Identidade e Permissões):** criar usuário administrativo com MFA, nunca usar a conta *root* no dia a dia e aplicar princípio do menor privilégio
+- [ ] **VPC, Subnets (Pública vs. Privada) e Security Groups (Firewall):** isolar o banco de dados em uma **subnet privada** (sem acesso direto da internet) e liberar portas apenas para a API/backend
+- [ ] **EC2 (Máquinas Virtuais Linux):** criar instância, acessar via **SSH**, atualizar SO, configurar firewall e subir um serviço real
+- [ ] **RDS (PostgreSQL gerenciado):** manutenção de banco, backups automáticos, *Point-in-Time Recovery*, criptografia em repouso (KMS) e em trânsito (SSL/TLS)
+- [ ] **Arquitetura de Migração (Supabase → AWS):** entender defesa em profundidade (Firewall/VPC + Backend/API + RLS), tirar acesso direto do navegador a dados sensíveis e planejar migração segura (`pg_dump` / migrações)
+- [ ] **CloudWatch:** acompanhar logs, uso de CPU/memória/disco e criar alarmes antes de o sistema cair
+
