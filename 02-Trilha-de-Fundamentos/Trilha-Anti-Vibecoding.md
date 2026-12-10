@@ -1,4 +1,4 @@
-# Trilha Anti-Vibecoding — Painel de Controle (20 Semanas)
+# Trilha Anti-Vibecoding — Painel de Controle (22 Semanas)
 
 > **Guia completo semana a semana (conceitos, aulas do CS50, laboratórios e critérios de domínio):** abra [`Roadmap-Semanal-Completo.md`](./Roadmap-Semanal-Completo.md).  
 > Este arquivo funciona como o seu **painel de acompanhamento rápido**. Marque `[x]` somente quando você conseguir **explicar com suas palavras** ou **fazer sozinha sem copiar pronto**.
@@ -68,3 +68,11 @@
 - [ ] **Semana 18 (Alura Linux + Amazon EC2):** criar VM Linux, acessar via **SSH** (ou SSM), atualizar SO, usar `tail -f`/`htop`/`df -h`/`ss -tulpn`, configurar firewall + `systemd` + HTTPS e desligar/terminar limpo sem sobras
 - [ ] **Semana 19 (Alura RDS fatiado sem DynamoDB + Postgres Backup):** provisionar RDS na subnet privada, testar bloqueio externo de firewall, backups automáticos, *Point-in-Time Recovery* (PITR), criptografia em repouso (**KMS**) e em trânsito (**SSL/TLS**)
 - [ ] **Semana 20 (Alura CloudWatch + Migração Supabase → AWS):** acompanhar logs e métricas (CPU/memória/disco/conexões) com alarmes no **CloudWatch** e desenhar o **Plano de Migração v1** com defesa em profundidade (Firewall/VPC + Backend/API + RLS) e rollback seguro (`pg_dump` / migrações)
+
+---
+
+## Ciclo 6 — Engenharia de IA Aplicada: RAG, GraphRAG & MCP (Semanas 21 a 22)
+> Detalhes completos: [Ciclo 6 no Roadmap Semanal](./Roadmap-Semanal-Completo.md#ciclo-6--engenharia-de-ia-aplicada-rag-graphrag--mcp-semanas-21-a-22)
+
+- [ ] **Semana 21 (Alura Flash Skills RAG + GraphRAG com Grafos):** entender embeddings, *chunking* e busca vetorial (**RAG**) vs. entidades, relações e bancos de grafos (**GraphRAG**), sabendo escolher quando cada um faz sentido (e quando GraphRAG é exagero)
+- [ ] **Semana 22 (Alura MCP Servers/Tools + Arquitetura Combinada):** dominar o **Model Context Protocol (MCP)** (`Tools`, `Resources`, `Prompts`), a diferença entre memória (**RAG/GraphRAG**) e protocolo/ferramentas (**MCP**), e desenhar os 3 trabalhando juntos com segurança atrás de permissões no Assistente IA
